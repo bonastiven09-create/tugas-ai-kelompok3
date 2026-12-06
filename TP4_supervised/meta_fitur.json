@@ -1,0 +1,43 @@
+{
+  "target": "Status",
+  "num_cols": [
+    "IPS",
+    "Kehadiran_Persen",
+    "SKS_Diambil",
+    "Semester",
+    "Jumlah_Keikutsertaan"
+  ],
+  "cat_cols": [
+    "Program_Studi"
+  ],
+  "model": "SVM_RBF",
+  "options": {
+    "Program_Studi": [
+      "Manajemen Informatika",
+      "Sistem Informasi",
+      "Teknik Informatika"
+    ]
+  },
+  "ranges": {
+    "IPS": [
+      1.7270261578360073,
+      4.0
+    ],
+    "Kehadiran_Persen": [
+      53.16428457306695,
+      100.0
+    ],
+    "SKS_Diambil": [
+      90.0,
+      144.0
+    ],
+    "Semester": [
+      2.0,
+      8.0
+    ],
+    "Jumlah_Keikutsertaan": [
+      0.0,
+      10.0
+    ]
+  }
+}

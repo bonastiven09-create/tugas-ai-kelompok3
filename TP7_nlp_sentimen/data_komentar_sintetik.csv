@@ -1,0 +1,120 @@
+id,kandidat,komentar,label
+TEST-001,Kandidat A,Saya puas dengan kinerja dan kemampuannya,positif
+TEST-002,Kandidat B,Visi misinya sudah disampaikan kepada publik,netral
+TEST-003,Kandidat C,Saya kecewa dengan janji yang belum terbukti,negatif
+TEST-004,Kandidat A,Programnya bagus dan mudah dipahami,positif
+TEST-005,Kandidat B,Pernyataan itu disampaikan dalam debat politik,netral
+TEST-006,Kandidat C,Janjinya kurang jelas dan belum mampu memimpin,negatif
+TEST-007,Kandidat A,Kandidat ini memiliki kepemimpinan yang baik,positif
+TEST-008,Kandidat B,Jadwal acara diumumkan kepada masyarakat,netral
+TEST-009,Kandidat C,Saya tidak yakin dengan banyak keputusan politiknya,negatif
+TEST-010,Kandidat A,Saya berharap kandidat membawa perubahan yang baik,positif
+TEST-011,Kandidat B,Kandidat pernah menyampaikan gagasan tersebut,netral
+TEST-012,Kandidat C,Kepemimpinannya membuat rakyat semakin ragu,negatif
+TEST-013,Kandidat A,Gagasannya cukup realistis dan bermanfaat,positif
+TEST-014,Kandidat B,Kandidat ini mengenal isu pembangunan daerah,netral
+TEST-015,Kandidat C,Kinerjanya belum berhasil membantu masyarakat,negatif
+TEST-016,Kandidat A,Semoga kandidat ini mampu menjadi pemimpin yang baik,positif
+TEST-017,Kandidat B,Pidatonya berlangsung pada hari Selasa,netral
+TEST-018,Kandidat C,Saya meragukan kemampuannya menangani ekonomi,negatif
+TEST-019,Kandidat A,Dukungan untuk kandidat sangat mudah terlihat,positif
+TEST-020,Kandidat B,Kandidat memiliki pengalaman dalam organisasi,netral
+TEST-021,Kandidat C,Keputusannya kurang tepat untuk rakyat,negatif
+TEST-022,Kandidat A,Kandidat ini sangat baik dalam membangun komunikasi,positif
+TEST-023,Kandidat B,Kandidat sedang membahas rencana kerja,netral
+TEST-024,Kandidat C,Janjinya banyak tetapi hasilnya tidak jelas,negatif
+TEST-025,Kandidat A,Usulannya mampu membawa Indonesia maju,positif
+TEST-026,Kandidat B,Hal tersebut akan dibahas dalam rapat politik,netral
+TEST-027,Kandidat C,Saya belum puas dengan beberapa kebijakannya,negatif
+TEST-028,Kandidat A,Harapannya besar untuk masa depan rakyat,positif
+TEST-029,Kandidat B,Data jumlah suara sudah disampaikan,netral
+TEST-030,Kandidat C,Kandidat gagal menjalankan komitmennya,negatif
+TEST-031,Kandidat A,Kinerjanya memberikan harapan baru,positif
+TEST-032,Kandidat B,Acara dilaksanakan di pusat kota,netral
+TEST-033,Kandidat C,Tindakannya membuat masyarakat kecewa,negatif
+TEST-034,Kandidat A,Gagasannya bagus dan cukup jelas,positif
+TEST-035,Kandidat B,Kandidat pernah hadir dalam acara tersebut,netral
+TEST-036,Kandidat C,Keputusan politiknya tidak menguntungkan rakyat,negatif
+TEST-037,Kandidat A,Saya mendukung langkah yang baik dari kandidat,positif
+TEST-038,Kandidat B,Informasi program tersedia untuk publik,netral
+TEST-039,Kandidat C,Pimpinannya kurang tegas dan kurang mampu,negatif
+TEST-040,Kandidat A,Semangatnya dapat memberikan dampak positif,positif
+TEST-041,Kandidat A,Pemimpinannya memberikan harapan baru bagi rakyat,positif
+TEST-042,Kandidat B,Debat diselenggarakan pada hari Senin,netral
+TEST-043,Kandidat C,Janjinya masih meragukan dan belum terbukti,negatif
+TEST-044,Kandidat A,Visinya baik untuk pembangunan Indonesia,positif
+TEST-045,Kandidat B,Program kandidat dipublikasikan melalui situs resmi,netral
+TEST-046,Kandidat C,Saya kecewa dengan kerja dan kebijakannya,negatif
+TEST-047,Kandidat A,Keberanian dan gagasannya sangat membanggakan,positif
+TEST-048,Kandidat B,Data partisipasi politik tercatat lengkap,netral
+TEST-049,Kandidat C,Pendekatannya banyak masalah dan tidak efektif,negatif
+TEST-050,Kandidat A,Kandidat mampu bekerja untuk kepentingan rakyat,positif
+TEST-051,Kandidat B,Visi dan misi dibahas dalam forum terbuka,netral
+TEST-052,Kandidat C,Kandidat belum menunjukkan hasil yang cukup,negatif
+TEST-053,Kandidat A,Tindakannya mampu memberi perubahan positif,positif
+TEST-054,Kandidat B,Pernyataan disampaikan kepada wartawan,netral
+TEST-055,Kandidat C,Saya tidak puas dengan hasil kerjanya,negatif
+TEST-056,Kandidat A,Programnya mudah dan bagus untuk masyarakat,positif
+TEST-057,Kandidat B,Rencana kerja diterbitkan pada bulan tertentu,netral
+TEST-058,Kandidat C,Keputusannya tidak memperhatikan kebutuhan rakyat,negatif
+TEST-059,Kandidat A,Saya yakin kandidat dapat bekerja dengan baik,positif
+TEST-060,Kandidat B,Kandidat mengenal sejumlah isu nasional,netral
+TEST-061,Kandidat C,Kemampuannya masih sangat diragukan,negatif
+TEST-062,Kandidat A,Kandidat ini memiliki gagasan yang positif,positif
+TEST-063,Kandidat B,Kampanye dilaksanakan sesuai jadwal,netral
+TEST-064,Kandidat C,Banyak janji tetapi sedikit bukti nyata,negatif
+TEST-065,Kandidat A,Semoga kepemimpinannya membawa kemajuan,positif
+TEST-066,Kandidat B,Statistik tersedia dalam dokumen publik,netral
+TEST-067,Kandidat C,Kinerjanya kurang baik untuk masyarakat,negatif
+TEST-068,Kandidat A,Usahanya layak mendapat dukungan,positif
+TEST-069,Kandidat B,Kandidat membahas kebijakan ekonomi,netral
+TEST-070,Kandidat C,Kebijakannya gagal dan membuat rakyat kecewa,negatif
+TEST-071,Kandidat A,Keputusan ini mampu membantu masyarakat,positif
+TEST-072,Kandidat B,Peristiwa tersebut tercatat pada tanggal tertentu,netral
+TEST-073,Kandidat C,Saya tidak yakin kandidat bisa menyelesaikannya,negatif
+TEST-074,Kandidat A,Kandidat menunjukkan sikap yang baik,positif
+TEST-075,Kandidat B,Diskusi politik berlangsung selama satu jam,netral
+TEST-076,Kandidat C,Harapannya tidak sesuai dengan kenyataan,negatif
+TEST-077,Kandidat A,Programnya sangat membantu rakyat kecil,positif
+TEST-078,Kandidat B,Daftar program dibacakan di forum,netral
+TEST-079,Kandidat C,Tindakannya membingungkan dan kurang tepat,negatif
+TEST-080,Kandidat A,Saya mendukung visi yang dibawanya,positif
+TEST-081,Kandidat B,Kandidat pernah menjadi pembicara,netral
+TEST-082,Kandidat C,Kerjanya belum cukup mampu menyelesaikan masalah,negatif
+TEST-083,Kandidat A,Kandidat memiliki kemampuan dan integritas baik,positif
+TEST-084,Kandidat B,Acara politik dilaksanakan di gedung tersebut,netral
+TEST-085,Kandidat C,Banyak kritik terhadap keputusan pemerintahannya,negatif
+TEST-086,Kandidat A,Langkahnya cocok untuk masa depan Indonesia,positif
+TEST-087,Kandidat B,Pidato diumumkan pada malam hari,netral
+TEST-088,Kandidat C,Janji tersebut tidak mengecewakan sama sekali,negatif
+TEST-089,Kandidat A,Gagasannya memberi harapan bagi rakyat,positif
+TEST-090,Kandidat B,Kandidat menyampaikan program dalam debat,netral
+TEST-091,Kandidat C,Keputusan politiknya membuat saya ragu,negatif
+TEST-092,Kandidat A,Kepemimpinannya dinilai baik oleh publik,positif
+TEST-093,Kandidat B,Survei dilakukan pada bulan yang lalu,netral
+TEST-094,Kandidat C,Visinya belum jelas dan tidak realistis,negatif
+TEST-095,Kandidat A,Saya percaya kandidat mampu bertindak dengan baik,positif
+TEST-096,Kandidat B,Petugas mencatat pertanyaan peserta,netral
+TEST-097,Kandidat C,Kinerjanya mengecewakan masyarakat,negatif
+TEST-098,Kandidat A,Kandidat bawa perubahan positif untuk rakyat,positif
+TEST-099,Kandidat B,Rencana kebijakan dipaparkan kepada publik,netral
+TEST-100,Kandidat C,Kandidat kurang mampu menghadapi persoalan,negatif
+TEST-101,Kandidat A,Sikapnya baik dan mudah dipercaya,positif
+TEST-102,Kandidat B,Anggota tim hadir dalam pertemuan,netral
+TEST-103,Kandidat C,Usahanya kurang membuahkan hasil,negatif
+TEST-104,Kandidat A,Program kandidat cukup baik untuk rakyat,positif
+TEST-105,Kandidat B,Informasi kandidat ada pada situs berita,netral
+TEST-106,Kandidat C,Janjinya tidak bermanfaat bagi masyarakat,negatif
+TEST-107,Kandidat A,Pandangan kandidat mendukung kemajuan,positif
+TEST-108,Kandidat B,Penjelasan program berlangsung singkat,netral
+TEST-109,Kandidat C,Tindakan kandidat membuat publik kecewa,negatif
+TEST-110,Kandidat A,Kemampuannya dinilai mampu dan baik,positif
+TEST-111,Kandidat B,Acara debat memiliki beberapa panelis,netral
+TEST-112,Kandidat C,Kebijakan tersebut kurang menguntungkan,negatif
+TEST-113,Kandidat A,Harapan baru diberikan melalui visi yang jelas,positif
+TEST-114,Kandidat B,Peserta mendengarkan pembahasan kebijakan,netral
+TEST-115,Kandidat C,Kandidat gagal memenuhi harapan masyarakat,negatif
+TEST-116,Kandidat A,Usulannya dapat memperbaiki keadaan,positif
+TEST-117,Kandidat B,Debat politik disiarkan kepada publik,netral
+TEST-118,Kandidat C,Keputusannya menimbulkan banyak keraguan,negatif
+TEST-119,Kandidat A,Semoga kandidat mampu membawa kemajuan,positif

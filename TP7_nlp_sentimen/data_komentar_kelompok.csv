@@ -1,0 +1,120 @@
+id,kandidat,komentar,label
+001,Kandidat A,Pemimpin seperti ini memang dibutuhkan Indonesia,positif
+002,Kandidat A,Saya masih meragukan kemampuan kandidat ini,negatif
+003,Kandidat A,Kandidat ini sudah lama dikenal masyarakat,netral
+004,Kandidat A,Cara bicaranya bagus dan mudah dipahami,positif
+005,Kandidat A,Banyak janji yang belum terbukti sampai sekarang,negatif
+006,Kandidat A,Kandidat ini pernah menjabat sebagai pejabat negara,netral
+007,Kandidat A,Semoga bisa membawa perubahan yang lebih baik,positif
+008,Kandidat A,Saya kurang yakin dengan kepemimpinannya,negatif
+009,Kandidat A,Visi misinya sudah disampaikan kepada publik,netral
+010,Kandidat A,Sosoknya terlihat dekat dengan masyarakat,positif
+011,Kandidat A,Kinerjanya masih perlu banyak diperbaiki,negatif
+012,Kandidat A,Namanya sering muncul dalam pemberitaan,netral
+013,Kandidat A,Saya percaya kandidat ini mampu memimpin,positif
+014,Kandidat A,Programnya terdengar bagus tetapi belum meyakinkan,negatif
+015,Kandidat A,Kandidat ini memiliki pengalaman di pemerintahan,netral
+016,Kandidat A,Semoga tetap mengutamakan kepentingan rakyat,positif
+017,Kandidat A,Saya tidak puas dengan hasil kerjanya,negatif
+018,Kandidat A,Kandidat ini berasal dari latar belakang politik,netral
+019,Kandidat A,Kepemimpinannya memberikan harapan baru,positif
+020,Kandidat A,Saya merasa kandidat ini kurang konsisten,negatif
+021,Kandidat A,Banyak masyarakat sedang membicarakan kandidat ini,netral
+022,Kandidat A,Pemikirannya cukup bagus untuk masa depan Indonesia,positif
+023,Kandidat A,Saya belum melihat perubahan yang nyata,negatif
+024,Kandidat A,Kandidat ini memiliki sejumlah program kerja,netral
+025,Kandidat A,Mudah-mudahan bisa menjalankan tugas dengan baik,positif
+026,Kandidat A,Saya kecewa dengan beberapa kebijakannya,negatif
+027,Kandidat A,Kandidat ini pernah mengikuti pemilihan sebelumnya,netral
+028,Kandidat A,Saya suka cara kandidat ini menyampaikan pendapat,positif
+029,Kandidat A,Janjinya terlalu banyak dan sulit dipercaya,negatif
+030,Kandidat A,Kandidat ini menjadi salah satu tokoh politik nasional,netral
+031,Kandidat A,Semoga mampu meningkatkan kesejahteraan rakyat,positif
+032,Kandidat A,Saya kurang setuju dengan cara kepemimpinannya,negatif
+033,Kandidat A,Kandidat ini memiliki pendukung dari berbagai daerah,netral
+034,Kandidat A,Program pendidikannya sangat menarik,positif
+035,Kandidat A,Saya tidak melihat hasil yang sesuai harapan,negatif
+036,Kandidat A,Kandidat ini pernah menyampaikan pidato politik,netral
+037,Kandidat A,Saya berharap kandidat ini dapat bekerja dengan jujur,positif
+038,Kandidat A,Sikapnya terkadang membuat masyarakat kecewa,negatif
+039,Kandidat A,Kandidat ini sedang menjadi bahan diskusi publik,netral
+040,Kandidat A,Menurut saya kandidat ini memiliki kemampuan yang baik,positif
+041,Kandidat B,Saya yakin kandidat ini bisa membawa kemajuan,positif
+042,Kandidat B,Kinerjanya belum menunjukkan hasil yang memuaskan,negatif
+043,Kandidat B,Kandidat ini mempunyai pengalaman dalam dunia politik,netral
+044,Kandidat B,Program kerjanya cukup menjanjikan,positif
+045,Kandidat B,Saya kurang percaya dengan janji-janji yang disampaikan,negatif
+046,Kandidat B,Kandidat ini pernah menduduki jabatan pemerintahan,netral
+047,Kandidat B,Sosoknya terlihat sederhana dan dekat dengan rakyat,positif
+048,Kandidat B,Banyak hal dari kepemimpinannya yang perlu dievaluasi,negatif
+049,Kandidat B,Kandidat ini menyampaikan beberapa rencana pembangunan,netral
+050,Kandidat B,Saya mendukung jika memang mampu bekerja untuk rakyat,positif
+051,Kandidat B,Saya kecewa dengan kebijakan yang pernah dibuat,negatif
+052,Kandidat B,Kandidat ini sering muncul dalam berita nasional,netral
+053,Kandidat B,Kemampuannya dalam berbicara di depan umum bagus,positif
+054,Kandidat B,Saya tidak yakin programnya bisa terlaksana,negatif
+055,Kandidat B,Kandidat ini memiliki latar belakang pendidikan tertentu,netral
+056,Kandidat B,Semoga bisa memperhatikan masyarakat kecil,positif
+057,Kandidat B,Kepemimpinannya masih memiliki banyak kekurangan,negatif
+058,Kandidat B,Kandidat ini mempunyai sejumlah pendukung,netral
+059,Kandidat B,Saya melihat potensi besar dari kandidat ini,positif
+060,Kandidat B,Banyak pernyataan yang membuat saya kecewa,negatif
+061,Kandidat B,Kandidat ini ikut membahas persoalan ekonomi nasional,netral
+062,Kandidat B,Program kesejahteraannya sangat menarik,positif
+063,Kandidat B,Saya merasa kinerjanya belum maksimal,negatif
+064,Kandidat B,Kandidat ini menghadiri beberapa kegiatan politik,netral
+065,Kandidat B,Semoga bisa menjadi pemimpin yang bertanggung jawab,positif
+066,Kandidat B,Saya kurang suka dengan cara dia mengambil keputusan,negatif
+067,Kandidat B,Kandidat ini memiliki visi dan misi pemerintahan,netral
+068,Kandidat B,Saya menghargai pengalaman dan kemampuannya,positif
+069,Kandidat B,Janji politiknya belum membuat saya yakin,negatif
+070,Kandidat B,Kandidat ini dikenal oleh banyak masyarakat,netral
+071,Kandidat B,Saya berharap Indonesia menjadi lebih maju di bawah kepemimpinannya,positif
+072,Kandidat B,Masih banyak masalah yang belum terselesaikan,negatif
+073,Kandidat B,Kandidat ini pernah memberikan pernyataan kepada media,netral
+074,Kandidat B,Saya suka gagasan pembangunan yang disampaikan,positif
+075,Kandidat B,Menurut saya kandidat ini kurang memahami kebutuhan rakyat,negatif
+076,Kandidat B,Kandidat ini memiliki rencana untuk beberapa sektor,netral
+077,Kandidat B,Semoga mampu menciptakan lapangan pekerjaan,positif
+078,Kandidat B,Saya tidak puas dengan beberapa keputusan politiknya,negatif
+079,Kandidat B,Kandidat ini menjadi pembahasan dalam berbagai diskusi,netral
+080,Kandidat B,Saya menilai kandidat ini memiliki sikap kepemimpinan yang baik,positif
+081,Kandidat C,Kandidat ini memiliki ide yang bagus untuk Indonesia,positif
+082,Kandidat C,Saya belum percaya dengan kemampuan kandidat ini,negatif
+083,Kandidat C,Kandidat ini pernah menjadi kepala daerah,netral
+084,Kandidat C,Cara menyampaikan gagasannya sangat menarik,positif
+085,Kandidat C,Saya tidak melihat bukti nyata dari programnya,negatif
+086,Kandidat C,Kandidat ini dikenal melalui kegiatan politiknya,netral
+087,Kandidat C,Semoga bisa memperbaiki kondisi ekonomi masyarakat,positif
+088,Kandidat C,Menurut saya kandidat ini belum layak memimpin,negatif
+089,Kandidat C,Kandidat ini mempunyai sejumlah gagasan pembangunan,netral
+090,Kandidat C,Saya suka keberaniannya menyampaikan pendapat,positif
+091,Kandidat C,Kinerjanya masih jauh dari harapan saya,negatif
+092,Kandidat C,Kandidat ini sedang ramai dibicarakan di media,netral
+093,Kandidat C,Pemikirannya bagus dan cukup realistis,positif
+094,Kandidat C,Saya kecewa dengan beberapa pernyataannya,negatif
+095,Kandidat C,Kandidat ini memiliki pengalaman di bidang pemerintahan,netral
+096,Kandidat C,Semoga dapat memperjuangkan kepentingan masyarakat,positif
+097,Kandidat C,Saya kurang yakin dengan kemampuan mengelola negara,negatif
+098,Kandidat C,Kandidat ini mempunyai pendukung di sejumlah wilayah,netral
+099,Kandidat C,Saya menilai kandidat ini memiliki potensi besar,positif
+100,Kandidat C,Banyak kebijakannya yang menurut saya kurang tepat,negatif
+101,Kandidat C,Kandidat ini pernah mengikuti kegiatan kampanye,netral
+102,Kandidat C,Saya berharap kandidat ini bisa membawa perubahan,positif
+103,Kandidat C,Programnya belum memberikan keyakinan kepada saya,negatif
+104,Kandidat C,Kandidat ini menyampaikan pendapat mengenai pendidikan,netral
+105,Kandidat C,Sosoknya terlihat memiliki kepedulian terhadap rakyat,positif
+106,Kandidat C,Saya tidak puas dengan cara kandidat ini bekerja,negatif
+107,Kandidat C,Kandidat ini memiliki pengalaman dalam organisasi,netral
+108,Kandidat C,Semoga bisa memimpin dengan adil dan jujur,positif
+109,Kandidat C,Saya menilai kandidat ini kurang konsisten,negatif
+110,Kandidat C,Kandidat ini menyampaikan rencana pembangunan nasional,netral
+111,Kandidat C,Saya mendukung gagasan yang berpihak kepada masyarakat,positif
+112,Kandidat C,Hasil kerjanya belum sesuai dengan harapan,negatif
+113,Kandidat C,Kandidat ini menjadi salah satu tokoh yang diperbincangkan,netral
+114,Kandidat C,Kemampuannya dalam memahami masalah masyarakat cukup baik,positif
+115,Kandidat C,Saya kurang tertarik dengan program yang ditawarkan,negatif
+116,Kandidat C,Kandidat ini memiliki sejumlah pengalaman politik,netral
+117,Kandidat C,Semoga mampu membawa Indonesia ke arah yang lebih baik,positif
+118,Kandidat C,Saya masih meragukan kualitas kepemimpinannya,negatif
+119,Kandidat C,Kandidat ini pernah memberikan wawancara kepada media,netral
